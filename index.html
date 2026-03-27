@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hojiakbar — Software Developer</title>
+  <meta name="description"
+    content="Hojiakbar is a passionate software developer crafting fast, scalable, and elegant digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── Cursor ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">HJ<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about" id="nav-about">About</a></li>
+      <li><a href="#skills" id="nav-skills">Skills</a></li>
+      <li><a href="#projects" id="nav-projects">Projects</a></li>
+      <li><a href="#contact" id="nav-contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-hire" id="btn-hire">Hire Me</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" id="mob-about">About</a></li>
+      <li><a href="#skills" id="mob-skills">Skills</a></li>
+      <li><a href="#projects" id="mob-projects">Projects</a></li>
+      <li><a href="#contact" id="mob-contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="particles" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="badge-pill">
+        <span class="badge-dot"></span>
+        Available for projects
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Hojiakbar</span>
+      </h1>
+      <p class="hero-sub">
+        <span class="typewriter" id="typewriter"></span><span class="caret">|</span>
+      </p>
+      <p class="hero-desc">
+        I craft lightning-fast, scalable software solutions with cle
+        an architecture and elegant code. Passionate about turning complex problems into simple, beautiful digital
+        experiences.
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary" id="view-work-btn">View My Work</a>
+        <a href="#contact" class="btn-ghost" id="get-in-touch-btn">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Years Exp.</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-orbit orbit-1">
+          <div class="orbit-icon" title="React">⚛️</div>
+        </div>
+        <div class="avatar-orbit orbit-2">
+          <div class="orbit-icon" title="Node.js">🟢</div>
+        </div>
+        <div class="avatar-orbit orbit-3">
+          <div class="orbit-icon" title="Python">🐍</div>
+        </div>
+        <div class="avatar-img-wrapper">
+          <img src="images/profile_avatar.png" alt="Hojiakbar - Software Developer" class="avatar-img"
+            id="profile-img" />
+          <div class="avatar-glow"></div>
+        </div>
+      </div>
+      <div class="code-card" id="code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">hojiakbar.js</span>
+        </div>
+        <div class="code-card-body">
+          <pre><code><span class="kw">const</span> <span class="var">developer</span> = {
+  <span class="key">name</span>: <span class="str">"Hojiakbar"</span>,
+  <span class="key">role</span>: <span class="str">"Software Developer"</span>,
+  <span class="key">passion</span>: <span class="str">"Building fast apps"</span>,
+  <span class="key">coffee</span>: <span class="num">∞</span>
+};</code></pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" id="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">WHO I AM</div>
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+
+      <div class="about-grid">
+        <div class="about-img-col">
+          <div class="about-img-frame">
+            <img src="images/projects_bg.png" alt="Developer at work" class="about-img" id="about-img" />
+            <div class="about-img-badge">
+              <span class="badge-icon">💻</span>
+              Full-Stack Dev
+            </div>
+            <div class="about-years-badge">
+              <span class="years-num">3+</span>
+              <span>Years<br />Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text-col">
+          <p class="about-lead">
+            I'm a <strong>Software Developer</strong> with a sharp focus on performance, modern architecture, and
+            developer experience.
+          </p>
+          <p class="about-body">
+            My journey started with a curiosity for how things work under the hood. Today I build everything from
+            blazing-fast web apps and REST APIs to mobile-first experiences — always with clean code and optimization in
+            mind.
+          </p>
+          <p class="about-body">
+            When I'm not coding, I'm exploring new frameworks, contributing to open source, or sharing knowledge with
+            the dev community.
+          </p>
+
+          <div class="about-traits">
+            <div class="trait"><span class="trait-icon">⚡</span>Performance First</div>
+            <div class="trait"><span class="trait-icon">🎯</span>Clean Architecture</div>
+            <div class="trait"><span class="trait-icon">🚀</span>Fast Delivery</div>
+            <div class="trait"><span class="trait-icon">🤝</span>Team Player</div>
+          </div>
+
+          <a href="#contact" class="btn-primary" id="about-contact-btn">Let's Talk</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">EXPERTISE</div>
+      <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+
+      <div class="skills-categories">
+        <div class="skill-category" id="skill-cat-frontend">
+          <div class="skill-cat-header">
+            <span class="cat-icon">🎨</span>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-react">
+              <div class="skill-meta"><span>React.js</span><span>92%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="92"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-ts">
+              <div class="skill-meta"><span>TypeScript</span><span>88%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-nextjs">
+              <div class="skill-meta"><span>Next.js</span><span>85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-css">
+              <div class="skill-meta"><span>CSS / Sass</span><span>90%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-backend">
+          <div class="skill-cat-header">
+            <span class="cat-icon">⚙️</span>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-node">
+              <div class="skill-meta"><span>Node.js</span><span>90%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-python">
+              <div class="skill-meta"><span>Python</span><span>85%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-express">
+              <div class="skill-meta"><span>Express / Fastify</span><span>87%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="87"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-pg">
+              <div class="skill-meta"><span>PostgreSQL</span><span>82%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="82"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-tools">
+          <div class="skill-cat-header">
+            <span class="cat-icon">🔧</span>
+            <h3>Tools & DevOps</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item" id="skill-git">
+              <div class="skill-meta"><span>Git / GitHub</span><span>95%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-docker">
+              <div class="skill-meta"><span>Docker</span><span>78%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="78"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-ci">
+              <div class="skill-meta"><span>CI/CD</span><span>80%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item" id="skill-aws">
+              <div class="skill-meta"><span>AWS / Vercel</span><span>75%</span></div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-pills">
+        <span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">TypeScript</span>
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">React</span>
+        <span class="tech-pill">Next.js</span>
+        <span class="tech-pill">Node.js</span>
+        <span class="tech-pill">Express</span>
+        <span class="tech-pill">PostgreSQL</span>
+        <span class="tech-pill">MongoDB</span>
+        <span class="tech-pill">Redis</span>
+        <span class="tech-pill">Docker</span>
+        <span class="tech-pill">Git</span>
+        <span class="tech-pill">REST APIs</span>
+        <span class="tech-pill">GraphQL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="projects" id="projects">
+    <div class="projects-bg"></div>
+    <div class="container">
+      <div class="section-label">PORTFOLIO</div>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card featured" id="proj-ecommerce">
+          <div class="project-img-wrap">
+            <div class="project-img proj-img-1"></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-1-live">Live Demo ↗</a>
+              <a href="#" class="proj-link-ghost" id="proj-1-code">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <h3>⚡ SwiftShop E-Commerce</h3>
+            <p>A blazing-fast e-commerce platform with real-time inventory, AI-powered recommendations, and sub-100ms
+              load times. Handles 10K+ concurrent users.</p>
+            <div class="project-metrics">
+              <span>🚀 &lt;100ms load</span>
+              <span>📦 10K+ users</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" id="proj-saas">
+          <div class="project-img-wrap">
+            <div class="project-img proj-img-2"></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-2-live">Live Demo ↗</a>
+              <a href="#" class="proj-link-ghost" id="proj-2-code">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Redis</span>
+            </div>
+            <h3>📊 Analytics SaaS</h3>
+            <p>Real-time analytics dashboard with websocket live updates, customizable widgets, and role-based access
+              control.</p>
+          </div>
+        </article>
+
+        <article class="project-card" id="proj-mobile">
+          <div class="project-img-wrap">
+            <div class="project-img proj-img-3"></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-3-live">Live Demo ↗</a>
+              <a href="#" class="proj-link-ghost" id="proj-3-code">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+            </div>
+            <h3>🤖 AI REST API</h3>
+            <p>High-performance REST API with ML inference pipeline, auto-scaling, and Dockerized deployment. 99.9%
+              uptime.</p>
+          </div>
+        </article>
+
+        <article class="project-card" id="proj-chat">
+          <div class="project-img-wrap">
+            <div class="project-img proj-img-4"></div>
+            <div class="project-overlay">
+              <a href="#" class="proj-link" id="proj-4-live">Live Demo ↗</a>
+              <a href="#" class="proj-link-ghost" id="proj-4-code">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Socket.io</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <h3>💬 Real-Time Chat App</h3>
+            <p>End-to-end encrypted chat application with rooms, file sharing, and offline message queuing powered by
+              Socket.io.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">LET'S CONNECT</div>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="contact-sub">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="contact-email">
+            <div class="contact-icon">📧</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:hojiakbar@example.com">hojiakbar@example.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-location">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p>Uzbekistan 🇺🇿</p>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-social">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/" target="_blank">github.com/hojiakbar</a>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-github" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" id="social-linkedin" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" id="social-twitter" title="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="Project idea / Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about your project..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="form-submit-btn">
+            <span>Send Message</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13" />
+              <path d="M22 2L15 22 11 13 2 9l20-7z" />
+            </svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">HJ<span class="accent">.</span></div>
+      <p>Crafted with ❤️ by Hojiakbar · © 2026</p>
+      <div class="footer-links">
+        <a href="#about" id="footer-about">About</a>
+        <a href="#projects" id="footer-projects">Projects</a>
+        <a href="#contact" id="footer-contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
